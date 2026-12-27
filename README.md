@@ -6,6 +6,12 @@ I wrote the original Gridworld algorithms by hand during my computer science deg
 
 This release uses a cleaned copy of the implementation with a test and reproducibility notes. I plan to update the project in future revisions. The [report](docs/report.md) records the current baseline.
 
+## Example output
+
+![Optimal actions and state values](docs/output-preview.svg)
+
+Arrows show the chosen action. Values from the two methods agree to within 8 × 10⁻¹¹.
+
 ## Experiment
 
 Do policy iteration and value iteration agree on the same stochastic grid?
