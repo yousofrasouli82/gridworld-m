@@ -1,4 +1,4 @@
-name: Check example
+name: Verify archive and test revised demo
 on: [push, pull_request]
 permissions:
   contents: read
@@ -13,6 +13,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Verify the archived bytes
+        run: cd original-version && sha256sum -c ../docs/source-sha256.txt
+      - name: Check original Python syntax
+        run: python -m compileall -q original-version
       - run: python -m pip install -r requirements.txt
+        working-directory: edited-version
       - run: python -m unittest -v
+        working-directory: edited-version
       - run: python main.py
+        working-directory: edited-version

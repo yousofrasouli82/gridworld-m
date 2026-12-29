@@ -14,7 +14,12 @@ outputs/
 *.pkl
 *.pdf
 *.docx
-*.ipynb
+
 *.log
 .DS_Store
 Thumbs.db
+
+.ipynb_checkpoints/
+*.ply
+scanned_document_*.jpg
+*.csv.gz
